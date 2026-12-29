@@ -1,7 +1,7 @@
 # LENGASPORT STORE
 
 ## Deskripsi
-SPORTZONE STORE merupakan aplikasi admin berbasis web untuk mengelola data kategori dan produk perlengkapan olahraga, seperti sepatu futsal, sepatu bola, jersey, bola, dan perlengkapan olahraga lainnya.
+LENGASPORT STORE merupakan aplikasi admin berbasis web untuk mengelola data kategori dan produk perlengkapan olahraga, seperti sepatu futsal, sepatu bola, jersey, bola, dan perlengkapan olahraga lainnya.
 
 ## Identitas Mahasiswa
 - Nama: Muhammad Furqan Ash Dzuhri

@@ -4,10 +4,10 @@
  **NIM** : 25010110078
  **Kelas** : B
  **Mata Kuliah** : Pemrograman Web
-- **Toko** : LENGASPORT STORE — Toko Perlengkapan Olahraga
-- **Framework** : CodeIgniter 3.1.13
-- **PHP** : 8.3.37
-- **Database** : MySQL
+ **Toko** : LENGASPORT STORE — Toko Perlengkapan Olahraga
+ **Framework** : CodeIgniter 3.1.13
+ **PHP** : 8.3.37
+ **Database** : MySQL
 
 ## Teknologi
  PHP

@@ -36,6 +36,7 @@ $config['base_url'] = 'http://localhost/pweb-25010110078/';
 |
 */
 $config['index_page'] = '';
+$config['default_controller'] = 'auth';
 
 /*
 |--------------------------------------------------------------------------
